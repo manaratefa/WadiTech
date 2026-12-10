@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نظام الري الذكي | وادي تيك</title>
+<meta name="description" content="نظام ري ذكي يقرا رطوبة التربة ويشغّل الطلمبة أوتوماتيك، وتقدر تتابعه وتتحكم فيه من الموبايل. من فريق وادي تيك.">
+<meta name="theme-color" content="#136b4a">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23136b4a'/%3E%3Cpath d='M16 6c0 0-7 8-7 13a7 7 0 0014 0c0-5-7-13-7-13z' fill='%23a9e5c6'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="نظام الري الذكي - الصفحة الرئيسية">
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <rect width="40" height="40" rx="12" fill="#e7f6ee"/>
+        <path d="M20 8c0 0-8 9.5-8 15a8 8 0 0016 0c0-5.5-8-15-8-15z" fill="#1fa76d"/>
+        <path d="M20 14c0 0-4 5-4 8a4 4 0 008 0c0-3-4-8-4-8z" fill="#a9e5c6"/>
+      </svg>
+      <span>نظام الري الذكي</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="روابط الصفحة">
+      <a href="#how">إزاي بيشتغل</a>
+      <a href="#why">المميزات</a>
+      <a href="#products">المنتجات</a>
+      <a href="#order">اطلب</a>
+    </nav>
+
+    <a class="btn btn--wa btn--sm header-cta" data-wa-product="النظام الكامل" href="#order">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm0 2a8 8 0 016.4 12.8l-.4.5.7 2.5-2.6-.7-.5.3A8 8 0 1112 4zm-3.3 4c-.2 0-.5 0-.7.3-.3.3-.9.9-.9 2s.8 2.3 1 2.5c.1.2 1.6 2.5 3.9 3.4 1.9.8 2.3.7 2.7.6.4 0 1.3-.5 1.5-1.1.2-.5.2-1 .1-1.1l-.6-.3-1.4-.7c-.2-.1-.4-.1-.5.1l-.6.8c-.1.1-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5l.4-.5c.1-.2.1-.3.2-.4 0-.2 0-.3-.1-.4l-.7-1.6c-.2-.4-.4-.4-.6-.4h-.6z" fill="currentColor"/></svg>
+      اطلب عبر واتساب
+    </a>
+
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="فتح القائمة">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="kicker">فريق وادي تيك</span>
+        <h1>ريّ ذكي يشتغل على قدر <span class="hl">حاجة التربة</span> للمياه</h1>
+        <p class="lead">
+          نظام بيقرا رطوبة التربة، ويشغّل الطلمبة أو يوقفها أوتوماتيك،
+          وتقدر تتابعه وتتحكم فيه من موبايلك في أي وقت.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn--wa" data-wa-product="النظام الكامل" href="#order">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm0 2a8 8 0 016.4 12.8l-.4.5.7 2.5-2.6-.7-.5.3A8 8 0 1112 4zm-3.3 4c-.2 0-.5 0-.7.3-.3.3-.9.9-.9 2s.8 2.3 1 2.5c.1.2 1.6 2.5 3.9 3.4 1.9.8 2.3.7 2.7.6.4 0 1.3-.5 1.5-1.1.2-.5.2-1 .1-1.1l-.6-.3-1.4-.7c-.2-.1-.4-.1-.5.1l-.6.8c-.1.1-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5l.4-.5c.1-.2.1-.3.2-.4 0-.2 0-.3-.1-.4l-.7-1.6c-.2-.4-.4-.4-.6-.4h-.6z" fill="currentColor"/></svg>
+            اطلب النظام كامل
+          </a>
+          <a class="btn btn--ghost" href="#products">شوف المكونات</a>
+        </div>
+
+        <ul class="hero-points">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 3v3M14 3v3M10 18v3M14 18v3M3 10h3M3 14h3M18 10h3M18 14h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            ESP8266 وحدة التحكم
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c0 0-6 7-6 11a6 6 0 0012 0c0-4-6-11-6-11z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+            حساس رطوبة التربة
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 18.5h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            متابعة من تطبيق Blynk
+          </li>
+        </ul>
+      </div>
+
+      <div class="hero-art">
+        <svg class="hero-art__svg" viewBox="0 0 420 420" role="img" aria-label="رسم توضيحي: نبات في التربة، مع حساس رطوبة مغروس في الأرض وقطرات مياه">
+          <defs>
+            <linearGradient id="gBg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#e4f4fa"/><stop offset="1" stop-color="#e7f6ee"/>
+            </linearGradient>
+            <linearGradient id="gDrop" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#6fd2ef"/><stop offset="1" stop-color="#0e5c7a"/>
+            </linearGradient>
+            <linearGradient id="gLeaf" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#28b878"/><stop offset="1" stop-color="#0f5138"/>
+            </linearGradient>
+            <linearGradient id="gSoil" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#e3cdaa"/><stop offset="1" stop-color="#c9a87f"/>
+            </linearGradient>
+          </defs>
+
+          <circle cx="210" cy="210" r="188" fill="url(#gBg)"/>
+          <circle cx="210" cy="210" r="188" fill="none" stroke="#ffffff" stroke-width="2" opacity=".8"/>
+
+          <path d="M80 292h260c13 0 24 11 24 24v26c0 13-11 24-24 24H80c-13 0-24-11-24-24v-26c0-13 11-24 24-24z" fill="url(#gSoil)"/>
+          <path d="M58 308h304" stroke="#b8935f" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+
+          <path d="M210 300v-92" stroke="#0f5138" stroke-width="7" stroke-linecap="round"/>
+          <path d="M210 260c-30 4-52-14-56-44 32-2 54 14 56 44z" fill="url(#gLeaf)"/>
+          <path d="M210 234c30 4 52-14 56-44-32-2-54 14-56 44z" fill="url(#gLeaf)" opacity=".92"/>
+          <path d="M210 214c-6-26 6-46 28-56 6 26-6 46-28 56z" fill="url(#gLeaf)" opacity=".86"/>
+
+          <rect x="284" y="182" width="20" height="28" rx="6" fill="#0e5c7a"/>
+          <path d="M294 210v90" stroke="#0e5c7a" stroke-width="6" stroke-linecap="round"/>
+          <circle cx="294" cy="232" r="4" fill="#6fd2ef"/>
+
+          <path d="M134 88c0 0-18 23-18 35a18 18 0 0036 0c0-12-18-35-18-35z" fill="url(#gDrop)"/>
+          <path d="M101 148c0 0-11 14-11 21a11 11 0 0022 0c0-7-11-21-11-21z" fill="#6fd2ef" opacity=".7"/>
+          <path d="M150 168c0 0-8 10-8 15a8 8 0 0016 0c0-5-8-15-8-15z" fill="#6fd2ef" opacity=".45"/>
+        </svg>
+
+        <span class="float-badge float-badge--a">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 8.5a14 14 0 0119 0M5.5 12a9.5 9.5 0 0113 0M8.6 15.4a5 5 0 016.8 0" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><circle cx="12" cy="19" r="1.6" fill="currentColor"/></svg>
+          متصل بالواي فاي
+        </span>
+        <span class="float-badge float-badge--b">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 18.5h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          تحكم من الموبايل
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="how">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">إزاي بيشتغل</span>
+        <h2>أربع خطوات من قراءة التربة لحد ما الطلمبة تشتغل</h2>
+        <p class="lead">النظام بيمشي في دايرة بسيطة ومتكررة، من غير ما تحتاج تقف جنب الأرض.</p>
+      </div>
+
+      <div class="steps">
+        <article class="step">
+          <div class="step-head">
+            <div class="step-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c0 0-6 7-6 11a6 6 0 0012 0c0-4-6-11-6-11z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9.5 14.5a2.5 2.5 0 002.5 2.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+            <h3>قياس</h3>
+            <span class="step-num">01</span>
+          </div>
+          <p>حساس رطوبة التربة مثبت في منطقة الجذور، بيقرا حالة التربة: محتاجة مياه ولا لأ.</p>
+        </article>
+
+        <article class="step">
+          <div class="step-head">
+            <div class="step-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 3v3M14 3v3M10 18v3M14 18v3M3 10h3M3 14h3M18 10h3M18 14h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+            <h3>تحليل</h3>
+            <span class="step-num">02</span>
+          </div>
+          <p>وحدة ESP8266 بتستقبل القراءة وتقارنها بالحد اللي انت ضابطه للتربة.</p>
+        </article>
+
+        <article class="step">
+          <div class="step-head">
+            <div class="step-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5 5 5-5h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="17" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+          </div>
+            <h3>تنفيذ</h3>
+            <span class="step-num">03</span>
+          </div>
+          <p>وحدة Relay بتشغّل الطلمبة لما التربة تحتاج مياه، وبتوقفها لما توصل للحد المناسب.</p>
+        </article>
+
+        <article class="step">
+          <div class="step-head">
+            <div class="step-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 18.5h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M9.5 9.5h5M9.5 13h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+            <h3>متابعة</h3>
+            <span class="step-num">04</span>
+          </div>
+          <p>لمبة LED بتوضح حالة التشغيل في النموذج، وتطبيق Blynk بيعرض الحالة وبيسمح بالتحكم من الموبايل.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tint" id="why">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">المميزات</span>
+        <h2>ليه نظام الري الذكي؟</h2>
+      </div>
+
+      <div class="features">
+        <article class="feature">
+          <div class="feature-head">
+            <div class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M3 12h3M18 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="12" r="3.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+          </div>
+            <h3>ري أوتوماتيك</h3>
+          </div>
+          <p>الري بيبدأ على حسب قراءة التربة، مش على ميعاد ثابت.</p>
+        </article>
+
+        <article class="feature">
+          <div class="feature-head">
+            <div class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 18.5h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+            <h3>تحكم من الموبايل</h3>
+          </div>
+          <p>تطبيق Blynk بيعرض حالة النظام، وبيسمح بالتشغيل والإيقاف من أي مكان.</p>
+        </article>
+
+        <article class="feature">
+          <div class="feature-head">
+            <div class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h10M4 17h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="18" cy="12" r="2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+          </div>
+            <h3>يدوي وأوتوماتيك</h3>
+          </div>
+          <p>تقدر تسيب النظام يشتغل لوحده، أو تتحكم فيه بنفسك في أي وقت.</p>
+        </article>
+
+        <article class="feature">
+          <div class="feature-head">
+            <div class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5 5 5-5h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="17" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+          </div>
+            <h3>مكونات بسيطة ومتاحة</h3>
+          </div>
+          <p>ESP8266 وحساس رطوبة وRelay ولمبة LED، سهلة التركيب والتوصيل.</p>
+        </article>
+      </div>
+
+      <p class="scope-note">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.4 3.3 8.3 8 9 4.7-.7 8-4.6 8-9V6l-8-3z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 12.2l2.2 2.2L15.5 10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>نطاق التطبيق المقترح: فدان تجريبي (٤٢٠٠ م²) لتوزيع الحساسات على القطاعات.</span>
+      </p>
+    </div>
+  </section>
+
+  <section class="section" id="products">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">المنتجات</span>
+        <h2>النظام كامل، أو أي مكون لوحده</h2>
+        <p class="lead">تقدر تطلب النظام كامل جاهز للتركيب، أو تختار المكونات اللي محتاجها واحدة واحدة.</p>
+      </div>
+
+      <div class="products" id="productsGrid">
+        <!-- الكروت بتتبني من ملف script.js -->
+      </div>
+      <noscript>
+        <p class="noscript-note">لازم تفعيل الجافاسكريبت في المتصفح لعرض المنتجات وأزرار الطلب.</p>
+      </noscript>
+    </div>
+  </section>
+
+  <section class="section" id="order">
+    <div class="container">
+      <div class="order-card">
+        <div class="order-copy">
+          <span class="kicker kicker--light">اطلب</span>
+          <h2>اطلب النظام أو أي مكون في دقيقة</h2>
+          <p>
+            اضغط على زرار الطلب في كارت المنتج، وهيتفتح واتساب برسالة جاهزة فيها اسم المنتج،
+            وتقدر تعدّلها قبل ما تبعت.
+          </p>
+        </div>
+        <div class="order-actions">
+          <a class="btn btn--wa btn--block" data-wa-product="النظام الكامل" href="#products">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm0 2a8 8 0 016.4 12.8l-.4.5.7 2.5-2.6-.7-.5.3A8 8 0 1112 4zm-3.3 4c-.2 0-.5 0-.7.3-.3.3-.9.9-.9 2s.8 2.3 1 2.5c.1.2 1.6 2.5 3.9 3.4 1.9.8 2.3.7 2.7.6.4 0 1.3-.5 1.5-1.1.2-.5.2-1 .1-1.1l-.6-.3-1.4-.7c-.2-.1-.4-.1-.5.1l-.6.8c-.1.1-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5l.4-.5c.1-.2.1-.3.2-.4 0-.2 0-.3-.1-.4l-.7-1.6c-.2-.4-.4-.4-.6-.4h-.6z" fill="currentColor"/></svg>
+            اطلب النظام كامل عبر واتساب
+          </a>
+          <a class="btn btn--light btn--block" href="#products">اختار مكون لوحده</a>
+          <p class="order-note">الطلب والتواصل بيتم عن طريق واتساب.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p class="footer-name">نظام الري الذكي <span>·</span> وادي تيك</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
