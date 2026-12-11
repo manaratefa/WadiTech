@@ -26,6 +26,7 @@
       <a href="#how">إزاي بيشتغل</a>
       <a href="#why">المميزات</a>
       <a href="#products">المنتجات</a>
+      <a href="#support">دعم فني</a>
       <a href="#order">اطلب</a>
     </nav>
 
@@ -253,6 +254,164 @@
     </div>
   </section>
 
+  <section class="section section--tint" id="support">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">دعم فني</span>
+        <h2>دعم فني وحلول سريعة</h2>
+        <p class="lead">لو حصلت مشكلة في التركيب أو التشغيل، ابدأ من هنا: أكتر المشاكل اللي بتقابلنا وحلولها خطوة بخطوة. ولو المشكلة لسه موجودة، ابعتلنا على واتساب وهنساعدك.</p>
+      </div>
+
+      <div class="support-grid">
+        <div class="faq-list">
+
+          <details class="faq">
+            <summary>
+              <span>الحساس مش بيقرا أي تغيير في رطوبة التربة</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="faq-body">
+              <ul>
+                <li>اتأكد إن الحساس مدفون في منطقة الجذور على عمق ٥–١٠ سم، مش في مسار المياه مباشرة.</li>
+                <li>بص على الكابل: مقطوع، أو طرفه مفكوك من الوحدة، أو داخل التراب بزيادة.</li>
+                <li>نضّف صفائح الحساس من الطين والأملاح بقطنة مبلولة، وسيبها تنشف قبل ما ترجعها.</li>
+                <li>لو القراءة واقفة على أعلى قيمة أو أقل قيمة ومش بتتغير خالص، جرّب حساس تاني أو غيّر مكانه.</li>
+              </ul>
+              <a class="faq-ask" data-wa-support="الحساس مش بيقرا" href="#support">مش لاقي حل؟ اسأل عن المشكلة دي على واتساب</a>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>
+              <span>الطلمبة مش بتشتغل لما التربة تحتاج مياه</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="faq-body">
+              <ul>
+                <li>شوف لمبة LED: بتوضح إن الوحدة شغالة ومستقبلة قراءة ولا لأ.</li>
+                <li>جرّب تشغّل الطلمبة يدوي من تطبيق Blynk. لو اشتغلت، يبقى المشكلة في ضبط الحد (threshold) مش في التوصيل.</li>
+                <li>راجع توصيل الـRelay: طرف الدخول من الوحدة، وطرفي الطلمبة على COM وNO.</li>
+                <li>لو الطلمبة على ٢٢٠ فولت، متلمسهاش بإيدك، وخلّي كهربائي يراجعها.</li>
+              </ul>
+              <a class="faq-ask" data-wa-support="الطلمبة مش بتشتغل" href="#support">مش لاقي حل؟ اسأل عن المشكلة دي على واتساب</a>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>
+              <span>ESP8266 مش بيتوصل بالواي فاي</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="faq-body">
+              <ul>
+                <li>الشبكة لازم تكون 2.4GHz، لأن ESP8266 مش بيدعم 5GHz.</li>
+                <li>راجع اسم الشبكة والباسورد في الكود، وقرّب الوحدة من الراوتر وجرّب تاني.</li>
+                <li>اعمل ريستارت للوحدة، ولو لسه مش متصلة افتح Serial Monitor وشوف رسالة الاتصال.</li>
+              </ul>
+              <a class="faq-ask" data-wa-support="الوحدة مش بتتوصل بالواي فاي" href="#support">مش لاقي حل؟ اسأل عن المشكلة دي على واتساب</a>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>
+              <span>تطبيق Blynk مش بيعرض القراءة</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="faq-body">
+              <ul>
+                <li>اتأكد إن الوحدة متصلة بالنت، من Serial Monitor أو من حالة الجهاز في التطبيق.</li>
+                <li>راجع الـAuth Token في الكود، وإنه نفس الجهاز اللي ظاهر في التطبيق.</li>
+                <li>الـpins (V) في التطبيق لازم تكون مطابقة للأرقام اللي في الكود.</li>
+                <li>لو النت ضعيف، التطبيق بيقطع الاتصال: اقفله وافتحه تاني.</li>
+              </ul>
+              <a class="faq-ask" data-wa-support="Blynk مش بيعرض القراءة" href="#support">مش لاقي حل؟ اسأل عن المشكلة دي على واتساب</a>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>
+              <span>القراءة بتتغير كتير أو الأرقام غريبة</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="faq-body">
+              <ul>
+                <li>استخدم مصدر 5V مستقر، وابعد كابل الحساس عن كابل الكهرباء وكابل الطلمبة.</li>
+                <li>خُد متوسط كذا قراءة في الكود بدل قراءة واحدة، عشان الرقم يهدى.</li>
+                <li>اتأكد إن الحساس مش ملامس لسلك مكشوف أو معدن موصل للمياه.</li>
+              </ul>
+              <a class="faq-ask" data-wa-support="القراءة بتتغير كتير" href="#support">مش لاقي حل؟ اسأل عن المشكلة دي على واتساب</a>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>
+              <span>الطلمبة شغالة على طول ومش بتقف</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="faq-body">
+              <ul>
+                <li>الحد (threshold) ممكن يكون متظبط غلط، أو الحساس شايف التربة ناشفة على طول.</li>
+                <li>اسحب الحساس من التربة وشوف القراءة بتتغير ولا لأ، عشان تعرف العيب من الحساس ولا من الإعدادات.</li>
+                <li>جرّب تفصل الكهرباء عن الـRelay وتوصلها تاني، عشان تتأكد إنه مش ملزوق (stuck).</li>
+                <li>حط حد أقصى لمدة الري في الكود كأمان، عشان الطلمبة تقف لوحدها مهما حصل.</li>
+              </ul>
+              <a class="faq-ask" data-wa-support="الطلمبة شغالة على طول" href="#support">مش لاقي حل؟ اسأل عن المشكلة دي على واتساب</a>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>
+              <span>إزاي أظبط حد الرطوبة المناسب لتربتي؟</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="faq-body">
+              <ul>
+                <li>خُد قراءتين: واحدة والتربة جافة تمامًا، وواحدة بعد ريّ كويس.</li>
+                <li>حط الحد في النص بينهم، مايل ناحية الجاف شوية، عشان الري يبدأ قبل ما الزرع يتعب.</li>
+                <li>كل تربة ليها أرقامها، فالأرقام اللي في أي فيديو مش هتشتغل عندك زي ما هي.</li>
+              </ul>
+              <a class="faq-ask" data-wa-support="ضبط حد الرطوبة" href="#support">مش لاقي حل؟ اسأل عن المشكلة دي على واتساب</a>
+            </div>
+          </details>
+
+          <details class="faq">
+            <summary>
+              <span>إيه اللي محتاجه قبل التركيب؟</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="faq-body">
+              <ul>
+                <li>مصدر 5V لوحدة التحكم والحساس، وRelay مناسب لحمل الطلمبة، وتوصيل كهربائي آمن للطلمبة.</li>
+                <li>مكان للحساس في منطقة الجذور، مش في الشمس المباشرة.</li>
+                <li>شبكة واي فاي 2.4GHz بتوصل لمكان الجهاز.</li>
+              </ul>
+              <a class="faq-ask" data-wa-support="التركيب" href="#support">مش لاقي حل؟ اسأل عن المشكلة دي على واتساب</a>
+            </div>
+          </details>
+
+        </div>
+
+        <aside class="support-card">
+          <div class="support-card-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.6A2.6 2.6 0 016.6 3h10.8A2.6 2.6 0 0120 5.6v7.8a2.6 2.6 0 01-2.6 2.6H9.2L4.4 20V5.6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.8 8.4h6.4M8.8 11.4h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+          <h3>تواصل مع الدعم</h3>
+          <p>قبل ما تبعتلنا، جهّز الحاجات دي عشان نوصل للحل بسرعة:</p>
+          <ul class="support-list">
+            <li>صورة واضحة لتوصيل الأسلاك</li>
+            <li>آخر قراءة ظاهرة في Blynk</li>
+            <li>نوع الطلمبة ومصدر الكهرباء بتاعها</li>
+          </ul>
+          <a class="btn btn--wa btn--block" data-wa-support="general" href="#support">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm0 2a8 8 0 016.4 12.8l-.4.5.7 2.5-2.6-.7-.5.3A8 8 0 1112 4zm-3.3 4c-.2 0-.5 0-.7.3-.3.3-.9.9-.9 2s.8 2.3 1 2.5c.1.2 1.6 2.5 3.9 3.4 1.9.8 2.3.7 2.7.6.4 0 1.3-.5 1.5-1.1.2-.5.2-1 .1-1.1l-.6-.3-1.4-.7c-.2-.1-.4-.1-.5.1l-.6.8c-.1.1-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5l.4-.5c.1-.2.1-.3.2-.4 0-.2 0-.3-.1-.4l-.7-1.6c-.2-.4-.4-.4-.6-.4h-.6z" fill="currentColor"/></svg>
+            كلّم الدعم على واتساب
+          </a>
+          <p class="support-note">الرسالة بتتفتح جاهزة، وتقدر تعدّلها قبل ما تبعت.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
   <section class="section" id="order">
     <div class="container">
       <div class="order-card">
@@ -281,6 +440,10 @@
 <footer class="site-footer">
   <div class="container">
     <p class="footer-name">نظام الري الذكي <span>·</span> وادي تيك</p>
+    <p class="footer-support">
+      محتاج مساعدة؟
+      <a data-wa-support="general" href="#support">كلّم الدعم الفني على واتساب</a>
+    </p>
   </div>
 </footer>
 

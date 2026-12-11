@@ -168,6 +168,35 @@ function waLink(productName) {
   return "https://wa.me/" + digits + "?text=" + encodeURIComponent(waMessage(productName));
 }
 
+function waSupportMessage(topic) {
+  const clean = String(topic || "").trim();
+  const suffix = clean && clean !== "general" ? " — " + clean : "";
+  return "مرحبًا، محتاجة دعم فني في نظام الري الذكي (وادي تيك)" + suffix + ".";
+}
+
+function applyWhatsAppSupportLinks() {
+  const nodes = document.querySelectorAll("[data-wa-support]");
+
+  Array.prototype.forEach.call(nodes, function (node) {
+    const topic = node.getAttribute("data-wa-support");
+    const digits = waDigits();
+    const link = digits
+      ? "https://wa.me/" + digits + "?text=" + encodeURIComponent(waSupportMessage(topic))
+      : "";
+
+    if (link) {
+      node.setAttribute("href", link);
+      node.setAttribute("target", "_blank");
+      node.setAttribute("rel", "noopener noreferrer");
+    } else {
+      node.addEventListener("click", function (event) {
+        event.preventDefault();
+        showToast("رقم واتساب الدعم لسه مش متسجل. اكتبيه في ملف script.js.");
+      });
+    }
+  });
+}
+
 function applyWhatsAppLinks() {
   const nodes = document.querySelectorAll("[data-wa-product]");
 
@@ -263,6 +292,7 @@ function initActiveSection() {
 document.addEventListener("DOMContentLoaded", function () {
   renderProducts();
   applyWhatsAppLinks();
+  applyWhatsAppSupportLinks();
   initNav();
   initActiveSection();
 });
